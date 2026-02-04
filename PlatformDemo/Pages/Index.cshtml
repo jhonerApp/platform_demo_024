@@ -1,0 +1,38 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div>
+    <table class="table table-hover">
+        <thead>
+            <tr>
+                <th>Plan ID</th>
+                <th>Purchase Date</th>
+                <th>Timesheets Logged</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var plan in Model.PlanSummaries)
+            {
+                <tr>
+                    <td>@plan.Id</td>
+                    <td>@plan.PurchaseDate.ToShortDateString()</td>
+                    <td>@plan.Timesheets.Count</td>
+                    <td>
+                        @if (plan.Timesheets.Count > 0)
+                        {
+                            <span class="badge bg-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">Pending</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo.core\\platformdemo.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|solutionrelative:platformdemo.core\\platformdemo.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo\\platformdemo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|solutionrelative:platformdemo\\platformdemo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|solutionrelative:platformdemo\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|solutionrelative:platformdemo\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|solutionrelative:platformdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo.core\\service\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|solutionrelative:platformdemo.core\\service\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo.core\\models\\timesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|solutionrelative:platformdemo.core\\models\\timesheet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo.core\\platformdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|solutionrelative:platformdemo.core\\platformdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo.core\\models\\serviceplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|solutionrelative:platformdemo.core\\models\\serviceplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo.core\\interface\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5EBF62-63F5-4FAA-8B9C-A48E248EBB79}|PlatformDemo.Core\\PlatformDemo.Core.csproj|solutionrelative:platformdemo.core\\interface\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|c:\\users\\jhonnel\\source\\repos\\platformdemo\\platformdemo\\platformdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8FFFF492-3B25-4B76-AE96-8210F9059E75}|PlatformDemo\\PlatformDemo.csproj|solutionrelative:platformdemo\\platformdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlatformDemo.Core",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\PlatformDemo.Core.csproj",
+              "RelativeDocumentMoniker": "PlatformDemo.Core\\PlatformDemo.Core.csproj",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\PlatformDemo.Core.csproj",
+              "RelativeToolTip": "PlatformDemo.Core\\PlatformDemo.Core.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T10:39:16.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlatformDemo",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\PlatformDemo.csproj",
+              "RelativeDocumentMoniker": "PlatformDemo\\PlatformDemo.csproj",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\PlatformDemo.csproj",
+              "RelativeToolTip": "PlatformDemo\\PlatformDemo.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T10:39:06.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlanService.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Service\\PlanService.cs",
+              "RelativeDocumentMoniker": "PlatformDemo.Core\\Service\\PlanService.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Service\\PlanService.cs",
+              "RelativeToolTip": "PlatformDemo.Core\\Service\\PlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:55:36.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServicePlan.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Models\\ServicePlan.cs",
+              "RelativeDocumentMoniker": "PlatformDemo.Core\\Models\\ServicePlan.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Models\\ServicePlan.cs",
+              "RelativeToolTip": "PlatformDemo.Core\\Models\\ServicePlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:34:40.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\Program.cs",
+              "RelativeDocumentMoniker": "PlatformDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\Program.cs",
+              "RelativeToolTip": "PlatformDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:23:41.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "PlatformDemo\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "PlatformDemo\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:50:21.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "PlatformDemo\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\Pages\\Index.cshtml",
+              "RelativeToolTip": "PlatformDemo\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T11:44:57.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPlanService.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Interface\\IPlanService.cs",
+              "RelativeDocumentMoniker": "PlatformDemo.Core\\Interface\\IPlanService.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Interface\\IPlanService.cs",
+              "RelativeToolTip": "PlatformDemo.Core\\Interface\\IPlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T11:34:25.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Timesheet.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Models\\Timesheet.cs",
+              "RelativeDocumentMoniker": "PlatformDemo.Core\\Models\\Timesheet.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\Models\\Timesheet.cs",
+              "RelativeToolTip": "PlatformDemo.Core\\Models\\Timesheet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T10:07:32.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlatformDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\PlatformDbContext.cs",
+              "RelativeDocumentMoniker": "PlatformDemo.Core\\PlatformDbContext.cs",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo.Core\\PlatformDbContext.cs",
+              "RelativeToolTip": "PlatformDemo.Core\\PlatformDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:20:52.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlatformDemo.csproj",
+              "DocumentMoniker": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\PlatformDemo.csproj",
+              "RelativeDocumentMoniker": "PlatformDemo\\PlatformDemo.csproj",
+              "ToolTip": "C:\\Users\\Jhonnel\\source\\repos\\PlatformDemo\\PlatformDemo\\PlatformDemo.csproj",
+              "RelativeToolTip": "PlatformDemo\\PlatformDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-22T07:19:20.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

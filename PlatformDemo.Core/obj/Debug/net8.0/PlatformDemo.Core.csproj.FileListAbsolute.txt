@@ -1,0 +1,12 @@
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\bin\Debug\net8.0\PlatformDemo.Core.deps.json
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\bin\Debug\net8.0\PlatformDemo.Core.dll
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\bin\Debug\net8.0\PlatformDemo.Core.pdb
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.csproj.AssemblyReference.cache
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.AssemblyInfoInputs.cache
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.AssemblyInfo.cs
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.csproj.CoreCompileInputs.cache
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.dll
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\refint\PlatformDemo.Core.dll
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\PlatformDemo.Core.pdb
+C:\Users\Jhonnel\source\repos\PlatformDemo\PlatformDemo.Core\obj\Debug\net8.0\ref\PlatformDemo.Core.dll
